@@ -1,0 +1,8 @@
+variable,pearson_r,p_value
+chronic_stress_score,-0.27149054558779256,0.0
+sleep_duration_hrs,0.17685908006903853,0.0
+sleep_quality_score,0.3026835337265765,0.0
+social_connection_score,0.1326811422977905,0.0
+water_intake_liters,-0.0017997979570964554,0.2031432654138884
+diet_ultra_processed_pct,-0.2746535064612825,0.0
+diet_omega3_freq,-0.0014740025420007493,0.2972841285008405
